@@ -1,0 +1,76 @@
+/* LG - Small Laptops: 1024px - 1280px */
+@media(max-width: 72rem){
+    /* 1150px / 16px = 71.875 or 72rem*/
+    /* 72rem x 16px = 1152px */
+   html{
+        font-size: 56.25%;
+        /* (I want to divide it by)9px / 16px = 56.25% */
+    } 
+
+    .features-grid-container{
+        column-gap: 2rem;
+    }
+    .cta-section{
+        margin-bottom: 20rem;
+    }
+}
+
+@media (max-width: 51rem){
+    /* 815px / 16px = 50.9375 or 51rem */
+    /* 51rem x 16px = 816px */
+
+       html{
+        font-size: 50%;
+        /* 8px / 16px = 50% */
+    }
+}
+
+/* SM - PHONE lANDSCAPE: 576px - 768px */
+
+@media(max-width: 43rem){
+    /* 680px / 16px = 42.5rem or 43rem */
+    /* 43rem x 16px = 688px */
+    html{
+        font-size: 43.75%;
+        /* 7px / 16px = 43.75% */
+    }
+    .cta-card {
+        padding: 8rem 16rem;
+    }
+    .features-section{
+         margin-bottom: 20rem;
+    }
+    .features-grid-container{
+        row-gap: 5rem;
+        column-gap: 0.5rem;
+    }
+}
+
+/* XS - PHONE PORTRAIT: < 576px */
+
+@media(max-width: 34rem){
+    /* 530px / 16px = 33.125 or 34 */
+    /* 34rem x 16px = 544px */
+
+    html{
+        font-size: 37.5%;
+        /* 6px / 16px = 0.375% = 37.5% */
+    }
+    .hero-heading-break{
+        /* display is used for block,inline,inline-block,flex and grid */
+        display:none;
+    }
+    .hero-section{
+        height: auto;
+    }
+    .features-grid-container{
+        grid-template-columns: 1fr;
+    }
+    .feature-img-swap-order{
+        grid-row: auto;
+        grid-column: auto;
+    }
+    .cta-card{
+        padding: 8rem 6rem;
+    }
+}

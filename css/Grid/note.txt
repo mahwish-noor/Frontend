@@ -1,0 +1,5 @@
+1.Using grids, we need to define our container first. Grid layout starts with this statement only.If grid is not working as expected then understand that this statement is not defined properly.
+2.Grid is perfect for multirow layouts-for complex things.
+3.It reduces the quantity of wrapper div,has it been done using flexbox.
+4.Start with small gaps,later increase it as per your requirement.
+5.Grid is used for structuring and flexbox is used for alignment. Use grids for creating page layouts and use flexbox for keeping items inside grids for alignment.

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.btn{
+    background: inherit;
+    color: white;
+    border: 3px solid transparent;
+    border-radius: 999px;
+    margin: 5px;
+    padding: 10px 24px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#parent button.active {
+    border-color: white;
+}
+</style>
+<body style="background-color: black; color:white;">
+    <div id="parent">
+        <button class="btn" id="red" style="background-color: red;">Red</button>
+        <button class="btn" id="blue" style="background-color: blue;">Blue</button>
+        <button class="btn" id="orange" style="background-color: orange;">Orange</button>
+        <button class="btn" id="pink" style="background-color: pink;">Pink</button>
+        <button class="btn" id="green" style="background-color: green;">Green</button>
+    </div>
+</body>
+<script src="2_background-color-changer.js"></script>
+</html>

@@ -1,0 +1,110 @@
+/* using rem instead of px */
+/* h1{
+    color: red;
+    font-size: 80px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+@media(max-width: 1500px){
+    h1{
+        color: blue;
+        font-size: 60px;
+    }
+}
+@media(max-width: 1000px){
+    h1{
+        color: green;
+        font-size: 40px;
+    }
+}
+@media(max-width: 500px){
+    h1{
+        color: orange;
+        font-size: 20px;
+    }
+} */
+
+
+*{
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+}
+html{
+    /* 1rem=16px(browser's default font-size,here we made it into 62.5% so 62.5% X 16px = 10px , so new 1rem=10px sets the browser's new default size as per this calc
+    Directly using 10px rewrites the font-size on the browser
+    */
+    font-size: 62.5%;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+}
+
+.main-container{
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 90%;
+}
+
+.reviews-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    gap: 2rem; 
+    margin: 10rem auto;
+}
+
+.review-card{
+    background-color: white;
+    padding: 2rem;
+    border: 1px solid darkgrey;
+    border-radius: 8px;
+}
+
+.review-heading{
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.review-text{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.review-person{
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* default font-size of the browser still remains 16px in media query irrespective of globally changing it in html universal here. */
+@media (max-width: 62.5rem){
+/* @media (max-width: 1000px){  1000px / 16px = 62.5 */
+
+    html{
+        font-size: 50%;
+        /* 16px x 50% = 8px */
+    }
+    .review-card{
+        padding: 3rem;
+        /* 2rem(.review-card has a padding of 2rem) x 8px(1rem inside this media-query) = 16px */
+    }
+
+}
+/* It's a beter practice to use rem values in media queries */
+@media (max-width: 31.25rem){ 
+/* @media (max-width: 500px){
+    1rem = 16px ->default browser font size.31.25 x 16px = 500px
+}*/
+    html{
+        font-size: 37.5%;
+        /* 16px x 37.5% = 6px */
+    }
+
+    .reviews-grid{
+        grid-template-columns: 1fr;
+    }
+    
+}

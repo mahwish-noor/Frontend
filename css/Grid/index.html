@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        body{
+            background: #d6cbcb;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px;
+        }
+        .container{
+            display:grid;
+            /* fr means free space */
+            /* grid-template-columns:auto 1fr; */
+            grid-template-columns:1fr 1fr 1fr;
+            grid-template-rows: 150px 150px;
+            text-align: center;
+            font-weight: bold;
+            line-height: 120px;
+            font-size: 22px;
+            background: white;
+            padding: 20px;
+            border: 3px solid #e3e3e3;
+            border-radius: 10px;
+            gap: 10px;
+
+        }
+        .item{
+            background: #6d8bdb;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .item:nth-child(2){background-color: aqua;}
+        .item:nth-child(3){background-color: rgb(66, 150, 150);}
+        .item:nth-child(4){background-color: rgb(142, 204, 204);}
+        .item:nth-child(5){background-color: rgb(76, 108, 167);}
+        .item:nth-child(6){background-color: rgb(58, 80, 80);}
+    </style>
+</head>
+<body>
+    <h1>Grid Container(display:grid)</h1>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+</body>
+</html>

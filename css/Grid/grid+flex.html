@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid+Flex</title>
+    <style>
+        body{
+            background: #dfdff8ce;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            padding: 40px;
+        }
+        .product-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+        }
+        .card{
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        .card img{
+            object-fit: contain;
+        }
+        .price{
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .btn-row{
+            display: flex;
+            gap: 10px;
+        }
+        .btn-blue {
+            background: #0071e3;
+            height: 30px;
+            width: 60px;
+            /* background-color: rgb(206, 206, 206); */
+            padding: 8px 18px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            color: white;
+        }
+        .btn-black{
+            background: #1d1d1f;
+            height: 30px;
+            width: 60px;
+            /* background-color: rgb(206, 206, 206); */
+            padding: 8px 18px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Products</h1>
+    <div class="product-grid">
+        <div class="card">
+            <!-- <img src="https://darlingretail.com/cdn/shop/files/iPhone_15_Pink_Pure_Back_iPhone_15_Pink_Pure_Front_2up_Screen__WWEN_cfd96ace-df87-4ab3-a96a-e8e9b13bb7b9_800x.jpg?v=1695104022" alt="" width="200px"> -->
+             <img src="https://image01-in.oneplus.net/media/202511/06/84bee93e851c33f9ea027b2ddd51c2b9.png?x-amz-process=image/format,webp/quality,Q_80" alt="" width="200px">
+            
+            <div class="price">$999</div>
+            <div class="btn-row">
+                <button class="btn-blue">Buy</button>
+                <button class="btn-black">Info</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyTt3j5Zqab4TkMhh19SrUs24HXSA4w0SiLg&s" alt="" width="200px">
+            <div class="price">$2999</div>
+            <div class="btn-row">
+                <button class="btn-blue">Buy</button>
+                <button class="btn-black">Info</button>
+            </div>
+        </div>
+        <div class="card">
+            <!-- <img src="https://s.alicdn.com/@sc04/kf/Hb51a601e761f4464a1f73048c66374beN/M-HORSE-Cheap-Price-3G-4G-Smartphone-6.6-Inch-HD-Quad-Core-4GB-64GB-Smartphone-Beauty-Camera-Android-Mobile-Phone.jpg" alt="" width="200px"> -->
+             <img src="https://mobilelabbd.com/cdn/shop/files/Black_fc046b5d-9ba2-4955-baff-9f8fc346f50f.jpg?v=1742277843" alt="" width="200px">
+    
+            <div class="price">$4999</div>
+            <div class="btn-row">
+                <button class="btn-blue">Buy</button>
+                <button class="btn-black">Info</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

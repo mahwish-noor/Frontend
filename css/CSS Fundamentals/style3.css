@@ -1,0 +1,47 @@
+body{
+    height: 1500px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+/* stays in the same place */
+.static{
+    background:lightblue;
+    position: static;
+}
+/* can be easily moved */
+.relative{
+    background: lightcoral;
+    position:relative;
+    top: 20px;
+    left:30px;
+}
+/* taking a parent reference, it can be moved anywhere */
+.parent{
+    background: #eee;
+    width: 300px;
+    height: 200px;
+    position: relative;
+    /* parent div ka reference ban gya */
+    margin: 30px;
+}
+/* come and sit near the parent box */
+.absolute{
+    background: lightgreen;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+
+}
+/* it won't move at all from the position assigned */
+.fixed{
+    background: gold;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* can be made sticky at the top or bottom of the page */
+.sticky{
+    background: violet;
+    position: sticky;
+    top: 0
+}

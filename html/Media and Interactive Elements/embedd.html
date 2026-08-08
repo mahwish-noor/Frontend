@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedding</title>
+</head>
+<body>
+    <!-- width can be 100% -->
+    <iframe width="400" height="180" src="https://www.youtube.com/embed/atRZXNDUxOQ?si=gp0sJGYtHegP-n7x" title="Study Tutorial" 
+    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; 
+    picture-in-picture" allowfullscreen sandbox="" loading="lazy">
+<!-- accelerometer - video adjusts upon phone tilting
+    autoplay - automatically play video cz some browsers block it,so this enables that feature
+    iframe can copy data to clipboard sasy if needed to be linked
+    encrypted-media : DRM protected content can be played say as of netflix
+    gyroscope: iframe uses device's gyroscope for 360 deg rotations
+    picture-in-picture:same window the video can be played in small window
+    sandbox: video from unknown source can be blocked using this or can be disabled by js
+    lazy loading - multiple files rendering in the same page hampers the website to slow down so using this.
+    This will only load the content in which the user is preventing from it to slow down.
+-->
+    </iframe>
+</body>
+</html>

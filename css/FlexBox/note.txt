@@ -1,0 +1,38 @@
+1.For flexbox,always decide a container first then only flexbox works.
+2.Flex containers control direction and spacing.
+3.Flex items maintain stabililty doesn't move downwards alike before it was introduced.
+4.For equal width of buttons,we should pass flex:1
+5.Flexbox fixes 90% of work be it-centering,spacing,putting elements side by side
+6.Main axis and cross axes - direction where to keep based on calculations on it's own
+Where main axis -> main axis and cross axis
+1.People use justify content when they need to align items - as they don't know the concept of main axis
+2.People start centering horizontally instead of vertically - axis meaning is not clear
+3.So flex doesn't work as expected and creates a confusion and panic.
+So main axis means - left to right whereas cross axis means - top to bottom (flex direction:col-top to bottom)
+
+4.justify-content works along main axis,
+align-items works along cross axis
+
+So tips before writing code for flexbox-
+(i)Draw what u want to obtain using a pen and paper.
+(ii)Don't start aligning before setting direction.
+(iii)Let row go as it is until you need the use of vertical stacking.
+(iv)Most of the time when things don't get properly aligned,it's most probable that axis alignment is using used wrong.
+Switching alignment makes it work.
+
+5.Now to center any items,we simply have to do three things -
+display:flex,justify-content:center,align-items:center
+6.flex centering only happens when we have a fixed height containers,without it vertical centering is not possible.
+7.Don't mix justify-content and align items without deciding the axis.
+Say used,flex direction-column ,so justify-content becomes vertical and align-items becomes horizontally
+
+8.There's a difference between content centering and text centering
+Flex box is for element centering not text,for text centering we should use text-align:center
+use height:100 vh for height centering responsive designs for login register page
+
+9.Difference between flexbox(furniture tool) and grid(architecture tool) -
+Flexbox is used when we want items in a single direction either row or column
+grid arranges both rows and columns in the same time.Multi row layout,multi column layout all are handled through grid which flex can't solve
+exact level placement,equal boxes can be created,magazine layout,dashboards,responsive grids,good spacing can be given and soo on.
+Most importantly we can make these using grids without wrapping grids.
+Grid gives a proper setting plan whereas flexbox helps in moving elements as per requirement

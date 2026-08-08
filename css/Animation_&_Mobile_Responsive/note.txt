@@ -1,0 +1,6 @@
+1.Designs are measured in three different ways - Relative units (rem,%), Fluid layouts(flexbox and css grid) and media queries.
+2.For any <h2> heading we can apply media queries raning b/w 0px,500px,1000px,1500px (add media with a width of 1500px with a h2 font-size of say 24px)
+
+3.Breakpoints - A specific screen width where a webpage's layout changes say for 980px it's has different layout and at 980 px it has completely different layout
+[Refer to the image - breakpoints_of_websites.png]
+4.Refer to the image - breakpoints_based_on_branding.png and selecting_breakpoints.png [for breakpoints best understanding]

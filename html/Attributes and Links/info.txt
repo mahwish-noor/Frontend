@@ -1,0 +1,5 @@
+1-id
+id="something"
+class="some-name"
+style="property:value" --> try to use only at a beginner level, later shall move on to external css
+title="text"

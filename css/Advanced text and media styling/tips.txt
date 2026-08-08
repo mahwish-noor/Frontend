@@ -1,0 +1,69 @@
+1.Text shadows,tranformations and spacing
+(a)text-shadow: added to text for a soft,subtle look in fonts
+(b)text-transform: uppercase ->to be used when navigation menu items,buttons,small labelings or need the heading to look strong, then we can make use of this
+(c)letter-spacing: provides good impact to the user's eyes.Apple uses too much spacing for elegant,clean and premium professional look
+
+2.
+(i)The text that is used in the website creates an impact when given proper padding(to breathe)
+(ii)Don't use bigger/darker shadows.This makes the website design looks outdated and bad.
+(iii)Make use of uppercase text-tranformation very carefully.Like use in small text places where caps is reqd.Avoid using caps in <p>tags.</p>
+(iv)Small changes create huge impact,like letter spacing say 0.5px also can give the website a premium look.
+(v)Also check for responsive as the letter spacing is different in mobile and desktop.
+
+3.Gradient colors - makes the website look elegant,premium and attractive with a soft subtle look.It is the mixing of soft colors together where two colors blend with each other and form a new shade.
+Say pink slowly blends to form purple.Blue blends to form green and yellow blends to form orange
+
+Now,there are 3 types of gradients -
+(a)Linear Gradient - forms a straight line.(good for banners,buttons)
+(b)Radial Gradient - where the colors blend in the form of a circle(used for glow effect)
+
+4.Linear gradient to be used when we want -
+ (a)soft header background
+ (b)modern hero section
+ (c)stylish button
+ (d)when we want colors to move side by side -> ->
+ Radial gradient to be used when -
+ (a)When we want the center to be bright
+ (b)when we want a glow effect
+ (c)say we want a softlight/spotlight in a card
+ (d)or when we want to centralise the eye attention of users to a certain point
+
+ 5.  *********KEY POINTS*********
+ (a)Always use light gradients,strong gradients bring professional look.
+ (b)don't use 3-4 loud colors together at all.
+ (c)always choose colors that can blend easily
+ (d)Don't use pure colors - red,blue(dark ones)
+
+ 6.Examples of good gradients-
+ #ff9a9e, #fad0c4, 
+
+ 7.Don't use gradient everywhere in the website - to be used in banners,buttons,important section,cards etc..or else the page shall look too colorful
+ 8.Gradients to text can also be added via webkit and it looks very different on mobiles,so do check for responsive.
+ 9.Use simple fonts, apply gradients design shall look premium.
+ 10.Rounded corner and box shadow - used in cards,images,input boxes,buttons,sections -makes a good UI look
+ border-radius: 5px-curve ,  10px - slighter curve , 20px - rounded curve , 50% - round
+ (i)Big boxes use smaller radius
+ (ii)Use big radius when having small elements/boxes
+ (iii)Use 50% for perfect circles and use same border-radius in the entire website.
+ 11.Box shadow - lies in the back of the box for an in-depth look. All big companies make use of soft shadows for a premium look
+ 12.Use soft shadow 0.1(perfect for transparency in the rgba part 0,0,0,0.1) with 0px(to keep it fixed) 4px(depth)10px(blur effect) -> parameter meaning.
+ Using transparency is important
+ 13.Avoid dark shadows,use shadows for cards
+ 14.Try using - border-radius,box-shadow and object-fit for images -> makes a wonderful combination
+ Don't ever stretch the images meaning set width + height + object fit.
+ Make the images consistent - use same shape(square,rounded,soft round)
+
+ *****FLEXBOX*****
+ Initially to create layouts , it created problems ->float was used where margin/width calculation was difficult.Alignment was tough creating overlapping.
+ Aligning things in the center was difficult, automatically items couldn't be aligned->responsive issues. Gap b/w items couldn't be controlled.
+ Vertical alignment was not possible,centering,top,bottom etc.
+ Considering navbars ->logo->items->buttons->icon(all aligned left,center,right in order as written),equal height couldn't be attained.
+ WHAT IT SOLVED - (modern navbars,professional hero sections,items centering,product grids,responsive layouts,pricing table,cards etc)
+ (i)perfect alignment
+ (ii)Vertical alignment
+ (iii)auto adjustment features came up for all screens (mobile responsive)
+ (iv)creating navbars became very easy
+ (v)Handling gap control became easy
+ (vi)Full control of element placing be it left to right,top to bottom,bottom to top etc(horizontally,vertically,individually)even automatic centering(with one line of code)
+
+We shall be discussing container vs items , main axis(row) vs cross axis(column),justify content,align items

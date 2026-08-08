@@ -1,0 +1,48 @@
+1.Don't use inline css in the industry for production environmnents. Use external css. Inline can be used for testing
+purpose.
+2.Don't overuse div id's for styling in external css.
+3.Don't miss out semicolons.
+4.Don't complicate html selectors while designing in css files. [keep designing simple]
+so,
+selector - who(design to be implemented on)
+property - what design to be done
+value - how and using which value attribute to attain the design.
+syntax - apply the correct syntax to obtain the result..
+selector{
+    property:value;
+}
+5.These hexadecimal color codes deals with 3 basic colors - green,red and blue.
+#ff0000 - red.
+#00ff00 - green.
+#0000ff - blue.
+It follows RGB format
+[In these 6 character color codes - the first two is for red, the next two is for green and the remaining two is for blue.]
+6.Every color follows a range that lies between (0-255)
+7.We can also add transparancy in the colors as the 4th parameter.
+8.HSL(Hue Saturation Light)way of colouring
+Hue- 0:red , 120:green , 240:blue
+Saturation means(how intense the color is)
+100% - full color, 0% - grey color, this can be made transparent by adding hsla(_,_,_,0.5) for example.
+So,to sum up we have 4 types of color referencing in CSS - 
+(i)Naming directly
+(ii)hexadecimal color coding scheme
+(iii)rgb format(255,0,0) and
+(iv) hsl(0,100%,50%).
+9.Next we have texting decoration - where we not only have to think about how to beautify the text but also it needs to be seen that how well it communicates,meaning it should have a good impact on the person reading without any eye pressure while reading it. It should create an impact on the reader that yes it's branding logo is worth the name.
+10.font-family: We have 3 in css,where the first one is the primary font and the rest two are the fallbacks(if the primary can't load,the others shall take it's place)
+11.font-size:There are 3 types of font-size
+px-pixels we use which stays fixed no matter what irrespective of the screen size. They can be logos,icons or any particular part of UI being worked on.
+But this has a drawback,as in small screen this px doesn't adjust the font-size automatically making UX bad.
+em/rem:It's relative to the parent element.
+1 em = 100% font-size of the parent element it take
+drawbacks-nesting elements will make em multiply and get stacked together
+rem:relative to the root html element
+1 rem = size of the root html element 
+usecases-consistent sidewide fontsize or working with typography system, heading,body text , caption or reqd to give scaling to margin/padding properly.
+This is predictable nesting as any elements possible.
+%/vw:Its relative to the parent value.[parent
+font size ka kitna percent lena hai]
+12.vw/vh - view-port width and view-port height (meaning it depends on out screen size) 
+1000px->1vw = 10px - to be used in hero section or button size inc/dec bcz these section varies on screen size
+13.font-weight : Thickness or thinness of a font
+100 - thin, 300 - light, 400 - normal, 500 - medium, 600 - semibold, 700 - bold, 800 - extra bold, 900 - black

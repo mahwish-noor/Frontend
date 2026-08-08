@@ -1,0 +1,16 @@
+1.content
+padding - andr ka spacing
+border
+margin - bahar ka spacing
+
+2.Now we have width,height,maximum-width,minimum-width,overflow in the concept of Width and Height
+
+3.Use % and max-width so that it doesn't create a problem in mobile responsive
+4. Use overflow , we have 
+overflow:auto(adds scrollbar if reqd automatically) , 
+overflow:(hides extra content) and 
+overflow:scroll(for scrollbar adding)
+5. Minimum and maximum widths = flexibilty width limits
+6.Whenever creating an absolute box, we need to give reference of it's parent div. The parent box will have position relative
+
+

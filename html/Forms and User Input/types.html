@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Input Types in Forms</h1>
+    <form action="">
+        <label for="name">Your Name:</label>
+        <input type="text" name="name" id="name" placeholder="Your Name" required>
+        <br>
+
+        <label for="password">Your Password:</label>
+        <input type="password" name="password" id="password" placeholder="Your Password">
+        <br>
+
+        <label for="email">Your Email:</label>
+        <input type="email" name="email" id="email" placeholder="Your Email">
+        <br>
+
+        <label for="age">Your Age:</label>
+        <input type="number" name="age" id="age" min="0" placeholder="Your Age">
+        <br>
+
+        <label for="dob">Your DOB:</label>
+        <input type="date" name="dob" id="dob" placeholder="Your Date of Birth">
+        <br>
+
+        <label for="color">Pick your favourite color:</label>
+        <input type="color" name="color" id="color" value="#ff1234" placeholder="Your favourite color">
+        <br>
+        
+        <label for="file">Upload your resume:</label>
+        <input type="file" name="resume" id="resume" placeholder="Your Resume">
+        <br>
+        
+        <p>Your Gender:</p>
+        <label><input type="radio" name="gender" id="gender" value="Male">Male</label>
+        <label><input type="radio" name="gender" id="gender" value="Female">Female</label>
+        <br>
+
+        <p>Your Hobbies:</p>
+       <label><input type="checkbox" name="gender" id="gender" value="Reading Books">Reading Books</label>
+       <label><input type="checkbox" name="gender" id="gender" value="Gymming">Gymming</label>
+       <label><input type="checkbox" name="gender" id="gender" value="Coding">Coding</label>
+       <label><input type="checkbox" name="gender" id="gender" value="Cooking">Cooking</label>
+       <label><input type="checkbox" name="gender" id="gender" value="Playing">Playing</label>
+       <label><input type="checkbox" name="gender" id="gender" value="Baking">Baking</label>
+       <br>
+
+      <button type="submit">Sign Up</button>
+      <br>
+      <button type="reset">Reset</button>
+      <br>
+      <button type="button">Click Here</button>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="example@gmail.com">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Account Details:</legend>
+            <label for="pass">Password:</label>
+            <input type="password" name="password" id="pass" required>
+            <br><br>
+            <label for="color">Favourite color:</label>
+            <input type="color" name="color" id="color" required>
+            <br><br>
+            <label for="volume">Volume:</label>
+            <input type="range" name="volume" id="volume" min="0" max="100" value="50">
+        </fieldset>
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Click here to reset</button>
+    </form>
+</body>
+</html>
