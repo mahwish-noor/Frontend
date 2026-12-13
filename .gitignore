@@ -6,4 +6,5 @@
 *.mp4
 *.mkv
 *.pdf
+reactjs/node_modules/
 portfolio/
