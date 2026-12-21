@@ -252,7 +252,7 @@ Some examples:
 
 GitHub: https://github.com/mahwish-noor/
 
-LinkedIn: https://www.linkedin.com/in/mahwish-noor-220183368/
+LinkedIn: https://www.linkedin.com/in/mahwish-noor/
 
 ---
 
